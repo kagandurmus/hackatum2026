@@ -2,7 +2,9 @@
 
 > A voice-based AI patient simulator where doctor candidates can make mistakes safely and learn to diagnose better.
 
-![MedSim thumbnail](images/thumbnail.png)
+<p align="center">
+  <img src="images/thumbnail.png" alt="MedSim thumbnail" width="300">
+</p>
 
 [Try it live](https://medsim-sandbox.mxapps.io/index.html?profile=Responsive) | [Devpost submission](https://devpost.com/software/medsim-k6lndf)
 
