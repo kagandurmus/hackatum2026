@@ -34,21 +34,29 @@ When the student ends the consultation, MedSim reviews the whole session and ret
 
 ### 1. Log in
 
-![Login screen](images/login_screen.png)
+<p align="center">
+  <img src="images/login_screen.png" alt="Login screen" width="700">
+</p>
 
 ### 2. Talk to the patient in real time
 
 The student speaks naturally. The patient answers with voice, reacts to how it is being treated, and may hold back or distort information depending on its personality and state.
 
-![Realtime voice conversation](images/realtime_voice_conversation.png)
+<p align="center">
+  <img src="images/realtime_voice_conversation.png" alt="Realtime voice conversation" width="700">
+</p>
 
 ### 3. Submit your diagnosis
 
-![Diagnosis submission](images/diagnosis_submission_form.png)
+<p align="center">
+  <img src="images/diagnosis_submission_form.png" alt="Diagnosis submission" width="700">
+</p>
 
 ### 4. Receive personalized feedback
 
-![Sample consultation feedback](images/sample_consultation_feedback.png)
+<p align="center">
+  <img src="images/sample_consultation_feedback.png" alt="Sample consultation feedback" width="700">
+</p>
 
 ## How it works
 
