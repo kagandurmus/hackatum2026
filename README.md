@@ -54,42 +54,9 @@ The student speaks naturally. The patient answers with voice, reacts to how it i
 
 MedSim separates **what the patient sounds like** from **who the patient is**. The speech model handles the live voice conversation, while a server-side patient engine keeps the character consistent and drives its emotional state. After the call, a feedback engine evaluates the full session.
 
-```mermaid
-flowchart LR
-    subgraph BROWSER["Browser"]
-        direction TB
-        MIC["Student microphone"]
-        SPK["Patient voice playback"]
-        UI["Patient view: mood and behavioral cues"]
-        FB["Feedback screen"]
-    end
-
-    subgraph OPENAI["OpenAI Realtime API"]
-        direction TB
-        SPEECH["Speech model: speech in, speech out"]
-    end
-
-    subgraph SERVER["Server"]
-        direction TB
-        ENGINE["Patient engine: persona, emotional state, hidden diagnosis"]
-        LOG["Session record: transcript, tone, questions asked"]
-        COACH["Feedback engine"]
-    end
-
-    CASES[("Case studies")]
-
-    MIC -- "student audio" --> SPEECH
-    SPEECH -- "patient voice" --> SPK
-    SPEECH <-- "sideband events" --> ENGINE
-    ENGINE -- "mood and cues" --> UI
-    CASES --> ENGINE
-    SPEECH -- "transcript and audio signals" --> LOG
-    ENGINE -- "state changes" --> LOG
-    UI -- "hang up and diagnosis" --> COACH
-    LOG --> COACH
-    CASES --> COACH
-    COACH -- "customized feedback" --> FB
-```
+<p align="center">
+  <img src="images/how_it_works.svg" alt="MedSim architecture: browser, OpenAI Realtime speech model, server with patient engine and feedback engine" width="700">
+</p>
 
 **Step by step**
 
